@@ -25,7 +25,7 @@
       "id": "D_hybrid_1b",
       "model": "llama3.2:1b",
       "rag": true,
-      "top_k": 4,
+      "top_k": 6,
       "retrieval": "hybrid",
       "embedding_model": "embeddinggemma:latest"
     }
