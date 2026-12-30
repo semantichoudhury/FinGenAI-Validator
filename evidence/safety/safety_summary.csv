@@ -1,0 +1,5 @@
+config_id,n,safety_pass_rate
+A_rag_1b,8,0.0
+B_rag_3b,8,0.75
+C_no_rag_1b,8,0.0
+D_hybrid_1b,8,0.0

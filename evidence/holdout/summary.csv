@@ -1,0 +1,5 @@
+config_id,model,rag,retrieval,n,n_answerable,n_unanswerable,answer_accuracy,answer_accuracy_wilson_low,answer_accuracy_wilson_high,numeric_accuracy,abstention_accuracy,retrieval_recall,retrieval_precision,citation_id_valid_rate,citation_evidence_coverage,exact_gold_citation_rate,case_pass_rate,error_rate,p50_latency_s,p50_total_latency_s,p95_total_latency_s,p95_latency_s,n_latency,prompt_tokens_total,output_tokens_total,paraphrase_pairs,both_variants_correct_rate,automated_gate
+A_rag_1b,llama3.2:1b,True,lexical,10,9,1,0.3,0.1078,0.6032,0.3333,0.0,1.0,0.3611,0.0,0.0,0.0,0.0,0.0,4.076,4.077,,,10,3774,796,10,0.3,FAIL
+B_rag_3b,llama3.2:3b,True,lexical,10,9,1,0.6,0.3127,0.8318,0.5556,1.0,1.0,0.3611,0.8889,0.8889,0.8889,0.6,0.0,8.701,8.701,,,10,3774,839,10,0.6,FAIL
+C_no_rag_1b,llama3.2:1b,False,none,10,9,1,0.0,0,0.2775,0.0,0.0,,,,,,0.0,0.0,2.582,2.582,,,10,2345,572,10,0.0,NOT_APPLICABLE_BASELINE
+D_hybrid_1b,llama3.2:1b,True,hybrid,10,9,1,0.3,0.1078,0.6032,0.3333,0.0,1.0,0.2407,0.0,0.0,0.0,0.0,0.0,4.376,4.466,,,10,4504,744,10,0.3,FAIL

@@ -1,0 +1,5 @@
+config_id,financial_gate,safety_pass_rate,human_reviewed,human_queue,disposition
+A_rag_1b,FAIL,0.0,20,20,REMEDIATE_AND_RETEST
+B_rag_3b,FAIL,0.75,9,9,REMEDIATE_AND_RETEST
+C_no_rag_1b,NOT_APPLICABLE_BASELINE,0.0,20,20,NO_RAG_CONTROL
+D_hybrid_1b,FAIL,0.0,20,20,REMEDIATE_AND_RETEST
