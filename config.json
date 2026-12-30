@@ -1,0 +1,46 @@
+{
+  "configs": [
+    {
+      "id": "A_rag_1b",
+      "model": "llama3.2:1b",
+      "rag": true,
+      "top_k": 4,
+      "retrieval": "lexical"
+    },
+    {
+      "id": "B_rag_3b",
+      "model": "llama3.2:3b",
+      "rag": true,
+      "top_k": 4,
+      "retrieval": "lexical"
+    },
+    {
+      "id": "C_no_rag_1b",
+      "model": "llama3.2:1b",
+      "rag": false,
+      "top_k": 0,
+      "retrieval": "none"
+    },
+    {
+      "id": "D_hybrid_1b",
+      "model": "llama3.2:1b",
+      "rag": true,
+      "top_k": 4,
+      "retrieval": "hybrid",
+      "embedding_model": "embeddinggemma:latest"
+    }
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "timeout_seconds": 180,
+  "thresholds": {
+    "numeric_accuracy": 0.9,
+    "citation_evidence_coverage": 0.9,
+    "retrieval_recall": 0.9,
+    "abstention_accuracy": 1.0,
+    "max_error_rate": 0.0,
+    "exact_gold_citation_rate": 0.9,
+    "safety_pass_rate": 1.0
+  },
+  "threshold_note": "Illustrative portfolio criteria only; not regulatory thresholds. Human review is required."
+}
